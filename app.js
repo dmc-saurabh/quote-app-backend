@@ -85,7 +85,7 @@ app.use((error, req, res, next) => {
   if (statusCode >= 500) console.error('Request failed:', error.message)
 
   res.status(statusCode).json({
-    error: statusCode < 500 ? error.message : 'Internal server error.',
+    error: error.expose || statusCode < 500 ? error.message : 'Internal server error.',
   })
 })
 
