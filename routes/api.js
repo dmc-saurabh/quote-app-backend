@@ -22,7 +22,7 @@ const SESSION_COOKIE = 'quote_admin_session'
 const SESSION_LIFETIME_MS = 7 * 24 * 60 * 60 * 1000
 const settingsKeys = ['customerDetails', 'prices']
 const PRODUCT_QUERY = `query Products($after: String) {
-  products(first: 50, after: $after, sortKey: TITLE) {
+  products(first: 250, after: $after, sortKey: TITLE) {
     nodes {
       id title handle productType
       featuredImage { url altText }
